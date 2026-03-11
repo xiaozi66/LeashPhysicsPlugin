@@ -1,0 +1,25 @@
+name: LeashPhysics
+version: 1.0.0
+main: com.example.leashphysics.LeashPhysicsPlugin
+api-version: '1.21'
+description: A plugin that adds physics to player leashes using Hooke's law
+author: YourName
+
+folia-supported: true
+load: POSTWORLD
+
+permissions:
+  leashphysics.use:
+    description: Allows using leash physics
+    default: true
+
+commands:
+  leashphysics:
+    description: Main command for leash physics plugin
+    usage: /<command>
+    permission: leashphysics.use
+  
+  unleash:
+    description: 解除你牵着的所有拴绳
+    usage: /<command>
+    permission: leashphysics.use
